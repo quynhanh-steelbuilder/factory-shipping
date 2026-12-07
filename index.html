@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Steel Builder — Shipping BI Dashboard T11/2026</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --surface-alt: #f8fafc;
+    --border: #e5eaf2;
+    --text: #0f172a;
+    --muted: #475569;
+    --subtle: #64748b;
+    --primary: #1d4ed8;
+    --primary-soft: #eff6ff;
+    --sb: #2563eb;
+    --ht: #0d9488;
+    --dcf: #d97706;
+    --green-bg: #dcfce7; --green-tx: #166534;
+    --yellow-bg: #fef3c7; --yellow-tx: #92400e;
+    --red-bg: #fee2e2; --red-tx: #991b1b;
+    --gray-bg: #f1f5f9; --gray-tx: #475569;
+    --radius: 14px;
+    --shadow-sm: 0 1px 2px rgba(15,23,42,0.04);
+    --shadow-md: 0 6px 20px rgba(15,23,42,0.06);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Top App Bar */
+  .topbar {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 30;
+  }
+  .topbar-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-logo-wrap {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
+    box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+  }
+  .brand-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .brand-title { font-size: 15.5px; font-weight: 800; color: var(--text); line-height: 1.2; }
+  .brand-sub { font-size: 12px; color: var(--subtle); }
+
+  /* Nav Tabs */
+  .nav-tabs {
+    display: flex;
+    gap: 4px;
+    background: var(--surface-alt);
+    padding: 4px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+  .nav-tab {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 7px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .nav-tab:hover { color: var(--text); background: rgba(15,23,42,0.04); }
+  .nav-tab.active {
+    background: var(--surface);
+    color: var(--primary);
+    box-shadow: var(--shadow-sm);
+  }
+  .tab-count {
+    font-size: 11px;
+    background: var(--gray-bg);
+    color: var(--muted);
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  .nav-tab.active .tab-count { background: var(--primary-soft); color: var(--primary); }
+
+  /* Plant Pill Switcher */
+  .plant-pills {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .p-pill {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .p-pill:hover { border-color: #cbd5e1; color: var(--text); }
+  .p-pill.active {
+    background: var(--text);
+    color: #fff;
+    border-color: var(--text);
+  }
+
+  /* Main Container */
+  .main {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .view { display: none; animation: fadeIn 0.18s ease; }
+  .view.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  /* KPI Strip */
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 960px) { .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .kpi-strip { grid-template-columns: 1fr; } }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .kpi-card.clickable { cursor: pointer; }
+  .kpi-card.clickable:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: #cbd5e1; }
+  .kpi-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .kpi-lbl { font-size: 12px; font-weight: 600; color: var(--subtle); text-transform: uppercase; letter-spacing: 0.03em; }
+  .kpi-num { font-size: 26px; font-weight: 800; color: var(--text); letter-spacing: -0.02em; line-height: 1.15; }
+  .kpi-meta { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+
+  /* Plant Interactive Cards */
+  .plant-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  @media (max-width: 860px) { .plant-cards { grid-template-columns: 1fr; } }
+  .plant-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: all 0.16s ease;
+    position: relative;
+  }
+  .plant-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: #cbd5e1; }
+  .plant-card.focused { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(29,78,216,0.14); }
+  .pc-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .pc-name { font-size: 15px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+  .pc-dot { width: 10px; height: 10px; border-radius: 50%; }
+  .pc-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 12px; }
+  .pc-m-lbl { font-size: 11px; color: var(--subtle); }
+  .pc-m-val { font-size: 15px; font-weight: 700; color: var(--text); }
+  .prog-track { height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+  .prog-fill { height: 100%; border-radius: 999px; }
+  .pc-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 12px; color: var(--subtle); }
+  .link-hint { color: var(--primary); font-weight: 600; }
+
+  /* Grid & Surface Cards */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  @media (max-width: 920px) { .grid-2 { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 16px;
+  }
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .card-title { font-size: 15px; font-weight: 700; color: var(--text); }
+  .card-sub { font-size: 12px; color: var(--subtle); margin-top: 2px; }
+
+  /* Mini Toggle */
+  .seg {
+    display: inline-flex;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .seg button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .seg button.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .b-green { background: var(--green-bg); color: var(--green-tx); }
+  .b-yellow { background: var(--yellow-bg); color: var(--yellow-tx); }
+  .b-red { background: var(--red-bg); color: var(--red-tx); }
+  .b-gray { background: var(--gray-bg); color: var(--gray-tx); font-weight: 600; }
+  .p-tag { padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 700; }
+  .t-sb { background: #dbeafe; color: #1e40af; }
+  .t-ht { background: #ccfbf1; color: #115e59; }
+  .t-dcf { background: #fef3c7; color: #92400e; }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+  th {
+    background: var(--surface-alt);
+    color: var(--subtle);
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  th.ctr, td.ctr { text-align: center; }
+  th.sortable { cursor: pointer; user-select: none; }
+  th.sortable:hover { color: var(--text); background: #eef2f7; }
+  .sort-arrow { font-size: 10px; color: var(--primary); margin-left: 3px; }
+  tbody tr.clickable { cursor: pointer; transition: background 0.12s ease; }
+  tbody tr.clickable:hover td { background: #f1f5f9; }
+  tr.row-red td:first-child { border-left: 3px solid #ef4444; }
+  tr.row-yellow td:first-child { border-left: 3px solid #f59e0b; }
+  tr.row-total td { background: #eff6ff; font-weight: 700; border-top: 2px solid #bfdbfe; color: var(--text); }
+
+  /* Project Filter Toolbar */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .toolbar input[type="search"], .toolbar select {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 9px;
+    font-size: 13px;
+    outline: none;
+  }
+  .toolbar input[type="search"] { min-width: 220px; flex: 1; max-width: 320px; }
+  .toolbar input:focus, .toolbar select:focus { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(29,78,216,0.12); }
+  .chip-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    padding: 6px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .chip.active { background: var(--primary-soft); color: var(--primary); border-color: #93c5fd; }
+
+  /* Charts */
+  .svg-wrap svg { width: 100%; height: auto; display: block; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+  .leg { display: inline-flex; align-items: center; gap: 6px; }
+  .leg-sq { width: 10px; height: 10px; border-radius: 3px; }
+  .leg-dash { width: 16px; border-top: 2px dashed #dc2626; }
+
+  /* Donut & Bars */
+  .donut-flex { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 22px; padding: 6px 0; }
+  .share-list { display: flex; flex-direction: column; gap: 10px; flex: 1; min-width: 210px; }
+  .share-item {
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: border-color 0.15s ease;
+  }
+  .share-item:hover { border-color: #94a3b8; }
+  .share-top { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+
+  /* Accordion (Progressive Disclosure) */
+  .acc-list { display: flex; flex-direction: column; gap: 10px; }
+  .acc-item {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    overflow: hidden;
+  }
+  .acc-btn {
+    width: 100%;
+    border: none;
+    background: var(--surface);
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .acc-btn:hover { background: var(--surface-alt); }
+  .acc-chev { transition: transform 0.2s ease; color: var(--subtle); font-size: 12px; }
+  .acc-item.open .acc-chev { transform: rotate(180deg); }
+  .acc-body { display: none; padding: 0 16px 14px; border-top: 1px solid var(--border); background: var(--surface-alt); }
+  .acc-item.open .acc-body { display: block; }
+  .acc-body ul { padding: 12px 0 0 18px; color: var(--muted); font-size: 13px; }
+  .acc-body li { margin-bottom: 6px; }
+
+  /* Slide-over Drawer */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.36);
+    z-index: 60;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+  }
+  .drawer-backdrop.open { display: block; opacity: 1; }
+  .drawer {
+    position: fixed;
+    top: 0; right: 0; bottom: 0;
+    width: 440px;
+    max-width: 92vw;
+    background: var(--surface);
+    box-shadow: -8px 0 30px rgba(15,23,42,0.16);
+    z-index: 70;
+    transform: translateX(100%);
+    transition: transform 0.22s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .drawer.open { transform: translateX(0); }
+  .drawer-head {
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .drawer-close {
+    border: 1px solid var(--border);
+    background: var(--surface-alt);
+    color: var(--muted);
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .drawer-close:hover { background: #e2e8f0; color: var(--text); }
+  .drawer-body { padding: 18px 20px; overflow-y: auto; flex: 1; }
+  .kv-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 16px; }
+  .kv-box { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+  .kv-k { font-size: 11px; color: var(--subtle); text-transform: uppercase; font-weight: 600; }
+  .kv-v { font-size: 16px; font-weight: 800; color: var(--text); margin-top: 2px; }
+  .drawer-sec-title { font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--subtle); letter-spacing: 0.03em; margin: 14px 0 8px; }
+  .drawer-note { background: #fffbeb; border: 1px solid #fde68a; color: #78350f; border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+  .drawer-action {
+    margin-top: 14px;
+    width: 100%;
+    border: none;
+    background: var(--primary);
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .drawer-action:hover { background: #1e40af; }
+
+  /* Week Detail Pill Strip */
+  .week-detail {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    font-size: 12.5px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  /* Tooltip */
+  .tooltip {
+    position: fixed;
+    pointer-events: none;
+    background: rgba(15, 23, 42, 0.94);
+    color: #fff;
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.45;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.22);
+    z-index: 100;
+    display: none;
+    max-width: 260px;
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo-wrap"><img src="data:image/png;base64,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" alt="Steel Builder" class="brand-logo-img"></div>
+        <div>
+          <div class="brand-title">Shipping BI — Tháng 11/2026</div>
+          <div class="brand-sub">3 Nhà máy: SB Phú Mỹ · HT · DCF</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" id="navTabs" aria-label="Điều hướng">
+        <button type="button" class="nav-tab active" data-tab="overview">Tổng quan</button>
+        <button type="button" class="nav-tab" data-tab="compare">So sánh &amp; Tuần</button>
+        <button type="button" class="nav-tab" data-tab="projects">Dự án <span class="tab-count" id="tabProjCount">46</span></button>
+        <button type="button" class="nav-tab" data-tab="audit">Cảnh báo tải thấp <span class="tab-count" id="tabAlertCount">11</span></button>
+      </nav>
+
+      <div class="plant-pills" id="plantPills" aria-label="Lọc nhanh nhà máy">
+        <button type="button" class="p-pill active" data-plant="ALL">Tất cả</button>
+        <button type="button" class="p-pill" data-plant="SB Phú Mỹ">SB Phú Mỹ</button>
+        <button type="button" class="p-pill" data-plant="HT">HT</button>
+        <button type="button" class="p-pill" data-plant="DCF">DCF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- TAB 1: OVERVIEW -->
+    <section class="view active" id="view-overview">
+      <div class="kpi-strip" id="kpiStrip"></div>
+
+      <div class="plant-cards" id="plantCards"></div>
+
+      <div class="grid-2">
+        <div class="card" style="margin-bottom:0">
+          <div class="card-head">
+            <div>
+              <div class="card-title">Sản lượng &amp; Tải bình quân 3 nhà máy</div>
+              <div class="card-sub">Di chuột để xem chi tiết · Nhấn vào cột để mở hồ sơ nhà máy</div>
+            </div>
+            <div class="seg" id="compMetricSeg">
+              <button type="button" class="active" data-cmode="BOTH">Cả hai</button>
+              <button type="button" data-cmode="TONS">Tấn</button>
+              <button type="button" data-cmode="KG">Kg/đv</button>
+            </div>
+          </div>
+          <div class="svg-wrap" id="compChart"></div>
+          <div class="legend">
+            <span class="leg"><span class="leg-sq" style="background:#2563eb"></span>Sản lượng (tấn)</span>
+            <span class="leg"><span class="leg-sq" style="background:#0f172a;border-radius:50%"></span>Tải BQ (kg/đv)</span>
+            <span class="leg"><span class="leg-dash" style="border-color:#dc2626"></span>Cont 40' (22T)</span>
+            <span class="leg"><span class="leg-dash" style="border-color:#d97706"></span>Xe NĐ (18T)</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:0">
+          <div class="card-head">
+            <div>
+              <div class="card-title">Cơ cấu sản lượng</div>
+              <div class="card-sub" id="shareChartSub">Nhấn vào từng mục để lọc sang danh sách dự án</div>
+            </div>
+            <div class="seg" id="shareModeSeg">
+              <button type="button" class="active" data-smode="PLANT">Theo Nhà máy</button>
+              <button type="button" data-smode="MARKET">Theo Thị trường</button>
+            </div>
+          </div>
+          <div id="shareChart"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: COMPARE & WEEKLY -->
+    <section class="view" id="view-compare">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Bảng tổng hợp so sánh 3 Nhà máy &amp; TỔNG</div>
+            <div class="card-sub">Nhấn vào bất kỳ dòng nhà máy nào để mở hồ sơ chi tiết sản lượng &amp; cảnh báo</div>
+          </div>
+          <span class="badge b-gray">Định mức: Cont 40' 22T · Cont 20' 17T · Xe NĐ 18T</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhà máy</th>
+                <th class="num">Cont</th>
+                <th class="num">Xe</th>
+                <th class="num">Tổng chuyến</th>
+                <th class="num">Sản lượng (T)</th>
+                <th class="num">Tỷ trọng</th>
+                <th class="num">Kg/đv BQ</th>
+                <th class="ctr">% Đạt tải</th>
+                <th class="ctr">% Đạt KH</th>
+                <th class="ctr">Neo / Cut-off</th>
+                <th class="ctr">Trạng thái</th>
+              </tr>
+            </thead>
+            <tbody id="summaryTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Diễn biến theo tuần (HT &amp; DCF)</div>
+            <div class="card-sub">Nhấn vào từng tuần trên biểu đồ để xem chi tiết số chuyến &amp; tải BQ tuần đó</div>
+          </div>
+          <div class="seg" id="weeklyModeSeg">
+            <button type="button" class="active" data-wmode="BOTH">HT &amp; DCF</button>
+            <button type="button" data-wmode="HT">Chỉ HT</button>
+            <button type="button" data-wmode="DCF">Chỉ DCF</button>
+          </div>
+        </div>
+        <div class="svg-wrap" id="weeklyChart"></div>
+        <div class="week-detail" id="weekDetailBar"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: PROJECTS -->
+    <section class="view" id="view-projects">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Danh sách Dự án đóng hàng (<span id="projCount">46</span>)</div>
+            <div class="card-sub">Nhấn vào bất kỳ dòng dự án nào để xem chi tiết Cont/Xe, mục tiêu tải và nguyên nhân</div>
+          </div>
+          <span id="projTotalPill" class="badge b-gray"></span>
+        </div>
+
+        <div class="toolbar">
+          <input type="search" id="searchInput" placeholder="Tìm mã dự án hoặc ghi chú...">
+          <select id="marketSelect" aria-label="Lọc theo thị trường">
+            <option value="ALL">Tất cả thị trường</option>
+            <option value="ÚC">ÚC</option>
+            <option value="ĐNA">ĐNA (nhóm JOB ĐNA của HT)</option>
+            <option value="NĐ">NĐ (Nội địa)</option>
+            <option value="Gia công">Gia công (Kirby)</option>
+          </select>
+          <div class="chip-row" id="loadChips">
+            <button type="button" class="chip active" data-load="ALL">Tất cả</button>
+            <button type="button" class="chip" data-load="RED">Đỏ (&lt;80%)</button>
+            <button type="button" class="chip" data-load="YELLOW">Vàng (80–90%)</button>
+            <button type="button" class="chip" data-load="GREEN">Xanh (≥90%)</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table id="projectTable">
+            <thead>
+              <tr>
+                <th class="sortable" data-sort="code">Mã DA <span class="sort-arrow"></span></th>
+                <th class="sortable" data-sort="plant">Nhà máy <span class="sort-arrow"></span></th>
+                <th class="sortable" data-sort="market">Thị trường <span class="sort-arrow"></span></th>
+                <th class="num sortable" data-sort="trips">Chuyến <span class="sort-arrow"></span></th>
+                <th class="num sortable" data-sort="kg">Sản lượng (T) <span class="sort-arrow"></span></th>
+                <th class="num sortable" data-sort="kg_per_unit">Kg/đv BQ <span class="sort-arrow"></span></th>
+                <th class="ctr sortable" data-sort="pct_load">% Đạt tải <span class="sort-arrow"></span></th>
+                <th class="ctr">Chi tiết</th>
+              </tr>
+            </thead>
+            <tbody id="projectTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ALERTS & AUDIT -->
+    <section class="view" id="view-audit">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">Dự án cảnh báo tải thấp (&lt; 80% chuẩn)</div>
+            <div class="card-sub">Nhấn vào từng dự án để xem đầy đủ chi tiết &amp; nguyên nhân ghi nhận trong file</div>
+          </div>
+          <button type="button" class="p-pill" id="jumpRedBtn">Mở trong bảng Dự án →</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã DA</th>
+                <th>Nhà máy</th>
+                <th>Thị trường</th>
+                <th class="num">Chuyến</th>
+                <th class="num">Kg/đv BQ</th>
+                <th class="ctr">% Đạt tải</th>
+                <th>Lý do ghi trong file</th>
+              </tr>
+            </thead>
+            <tbody id="alertTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+
+    </section>
+  </main>
+
+  <!-- Slide-over Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div id="drawerTitle" style="font-size:17px;font-weight:800;color:var(--text)">Chi tiết</div>
+        <div id="drawerSub" style="font-size:12.5px;color:var(--subtle);margin-top:2px"></div>
+      </div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Đóng">×</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <div class="tooltip" id="tooltip"></div>
+
+<script>
+(function() {
+  const PROJECTS = [{"plant": "SB Phú Mỹ", "code": "AU-740", "market": "ÚC", "kh": 4, "actual": 4, "cont": 4, "xe": 0, "trips": 4, "kg": 76630.0, "target_kg": 88000, "kg_per_unit": 19157.5, "pct_load": 87.1, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "AU-755", "market": "ÚC", "kh": 4, "actual": 4, "cont": 4, "xe": 0, "trips": 4, "kg": 70690.0, "target_kg": 88000, "kg_per_unit": 17672.5, "pct_load": 80.3, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "AU-790", "market": "ÚC", "kh": 1, "actual": 1, "cont": 1, "xe": 0, "trips": 1, "kg": 13560.0, "target_kg": 22000, "kg_per_unit": 13560.0, "pct_load": 61.6, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "Cont cuối Building 02 phải ship cho khách lắp dựng"}, {"plant": "SB Phú Mỹ", "code": "AU-806", "market": "ÚC", "kh": 10, "actual": 10, "cont": 10, "xe": 0, "trips": 10, "kg": 206150.0, "target_kg": 220000, "kg_per_unit": 20615.0, "pct_load": 93.7, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "AU-831", "market": "ÚC", "kh": 6, "actual": 6, "cont": 6, "xe": 0, "trips": 6, "kg": 121230.0, "target_kg": 132000, "kg_per_unit": 20205.0, "pct_load": 91.8, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "AU-843", "market": "ÚC", "kh": 8, "actual": 8, "cont": 8, "xe": 0, "trips": 8, "kg": 171300.0, "target_kg": 176000, "kg_per_unit": 21412.5, "pct_load": 97.3, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "AU-848", "market": "ÚC", "kh": 10, "actual": 10, "cont": 10, "xe": 0, "trips": 10, "kg": 216780.0, "target_kg": 220000, "kg_per_unit": 21678.0, "pct_load": 98.5, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "AU-872/901", "market": "ÚC", "kh": 25, "actual": 25, "cont": 25, "xe": 0, "trips": 25, "kg": 517910.0, "target_kg": 550000, "kg_per_unit": 20716.4, "pct_load": 94.2, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "AU-874", "market": "ÚC", "kh": 1, "actual": 1, "cont": 1, "xe": 0, "trips": 1, "kg": 20200.0, "target_kg": 22000, "kg_per_unit": 20200.0, "pct_load": 91.8, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "SB Phú Mỹ", "code": "VN-835/728", "market": "NĐ", "kh": 12, "actual": 12, "cont": 0, "xe": 12, "trips": 12, "kg": 230280.0, "target_kg": 216000, "kg_per_unit": 19190.0, "pct_load": 106.6, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "11 Xe mooc 12m + 1 xe tải nhỏ"}, {"plant": "SB Phú Mỹ", "code": "VN-802", "market": "NĐ", "kh": 2, "actual": 2, "cont": 0, "xe": 2, "trips": 2, "kg": 21990.0, "target_kg": 36000, "kg_per_unit": 10995.0, "pct_load": 61.1, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "Hàng bên kho SMC 1B công trình chưa nhận được"}, {"plant": "HT", "code": "AU 662", "market": "ÚC", "kh": 2, "actual": 2, "cont": 2, "xe": 0, "trips": 2, "kg": 25660.0, "target_kg": 39000.0, "kg_per_unit": 12830.0, "pct_load": 65.8, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "W2: Cont 20 Ft"}, {"plant": "HT", "code": "AU 755", "market": "ÚC", "kh": 3, "actual": 3, "cont": 3, "xe": 0, "trips": 3, "kg": 55340.0, "target_kg": 66000.0, "kg_per_unit": 18446.7, "pct_load": 83.8, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 758", "market": "ÚC", "kh": 14, "actual": 14, "cont": 14, "xe": 0, "trips": 14, "kg": 316510.0, "target_kg": 308000.0, "kg_per_unit": 22607.9, "pct_load": 102.8, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 778", "market": "ÚC", "kh": 1, "actual": 1, "cont": 1, "xe": 0, "trips": 1, "kg": 12390.0, "target_kg": 22000.0, "kg_per_unit": 12390.0, "pct_load": 56.3, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "W2: Cont cầu thang"}, {"plant": "HT", "code": "AU 779", "market": "ÚC", "kh": 10, "actual": 10, "cont": 10, "xe": 0, "trips": 10, "kg": 210222.0, "target_kg": 220000.0, "kg_per_unit": 21022.2, "pct_load": 95.6, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 789", "market": "ÚC", "kh": 2, "actual": 2, "cont": 2, "xe": 0, "trips": 2, "kg": 24810.0, "target_kg": 39000.0, "kg_per_unit": 12405.0, "pct_load": 63.6, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "W1: Cont 20"}, {"plant": "HT", "code": "AU 801", "market": "ÚC", "kh": 1, "actual": 1, "cont": 1, "xe": 0, "trips": 1, "kg": 20880.0, "target_kg": 22000.0, "kg_per_unit": 20880.0, "pct_load": 94.9, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 808", "market": "ÚC", "kh": 1, "actual": 1, "cont": 1, "xe": 0, "trips": 1, "kg": 23220.0, "target_kg": 22000.0, "kg_per_unit": 23220.0, "pct_load": 105.5, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 812", "market": "ÚC", "kh": 3, "actual": 3, "cont": 3, "xe": 0, "trips": 3, "kg": 55420.0, "target_kg": 66000.0, "kg_per_unit": 18473.3, "pct_load": 84.0, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 818", "market": "ÚC", "kh": 2, "actual": 2, "cont": 2, "xe": 0, "trips": 2, "kg": 40140.0, "target_kg": 44000.0, "kg_per_unit": 20070.0, "pct_load": 91.2, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 846", "market": "ÚC", "kh": 5, "actual": 5, "cont": 5, "xe": 0, "trips": 5, "kg": 120020.0, "target_kg": 110000.0, "kg_per_unit": 24004.0, "pct_load": 109.1, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 850", "market": "ÚC", "kh": 6, "actual": 6, "cont": 6, "xe": 0, "trips": 6, "kg": 126670.0, "target_kg": 132000.0, "kg_per_unit": 21111.7, "pct_load": 96.0, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 851", "market": "ÚC", "kh": 4, "actual": 4, "cont": 4, "xe": 0, "trips": 4, "kg": 60380.0, "target_kg": 83000.0, "kg_per_unit": 15095.0, "pct_load": 72.7, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "W4: Cont 20"}, {"plant": "HT", "code": "AU 855", "market": "ÚC", "kh": 2, "actual": 2, "cont": 2, "xe": 0, "trips": 2, "kg": 38870.0, "target_kg": 44000.0, "kg_per_unit": 19435.0, "pct_load": 88.3, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 856", "market": "ÚC", "kh": 16, "actual": 16, "cont": 16, "xe": 0, "trips": 16, "kg": 340420.0, "target_kg": 352000.0, "kg_per_unit": 21276.2, "pct_load": 96.7, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 863", "market": "ÚC", "kh": 4, "actual": 4, "cont": 4, "xe": 0, "trips": 4, "kg": 72470.0, "target_kg": 88000.0, "kg_per_unit": 18117.5, "pct_load": 82.4, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 866", "market": "ÚC", "kh": 5, "actual": 5, "cont": 5, "xe": 0, "trips": 5, "kg": 107940.0, "target_kg": 110000.0, "kg_per_unit": 21588.0, "pct_load": 98.1, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 868", "market": "ÚC", "kh": 5, "actual": 5, "cont": 5, "xe": 0, "trips": 5, "kg": 71250.0, "target_kg": 110000.0, "kg_per_unit": 14250.0, "pct_load": 64.8, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "W1: Hàng khung, khối lượng nhẹ"}, {"plant": "HT", "code": "AU 870", "market": "ÚC", "kh": 14, "actual": 14, "cont": 14, "xe": 0, "trips": 14, "kg": 254850.0, "target_kg": 308000.0, "kg_per_unit": 18203.6, "pct_load": 82.7, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 872", "market": "ÚC", "kh": 4, "actual": 4, "cont": 4, "xe": 0, "trips": 4, "kg": 85610.0, "target_kg": 88000.0, "kg_per_unit": 21402.5, "pct_load": 97.3, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 879", "market": "ÚC", "kh": 6, "actual": 6, "cont": 6, "xe": 0, "trips": 6, "kg": 128840.0, "target_kg": 132000.0, "kg_per_unit": 21473.3, "pct_load": 97.6, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 895", "market": "ÚC", "kh": 1, "actual": 1, "cont": 1, "xe": 0, "trips": 1, "kg": 19390.0, "target_kg": 22000.0, "kg_per_unit": 19390.0, "pct_load": 88.1, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "AU 901", "market": "ÚC", "kh": 5, "actual": 5, "cont": 5, "xe": 0, "trips": 5, "kg": 102920.0, "target_kg": 110000.0, "kg_per_unit": 20584.0, "pct_load": 93.6, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "SG 834", "market": "ĐNA", "kh": 3, "actual": 3, "cont": 3, "xe": 0, "trips": 3, "kg": 20930.0, "target_kg": 61000.0, "kg_per_unit": 6976.7, "pct_load": 34.3, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "W3: Cont 20"}, {"plant": "HT", "code": "VN 754", "market": "ĐNA", "kh": 1, "actual": 1, "cont": 0, "xe": 1, "trips": 1, "kg": 5830.0, "target_kg": 18000.0, "kg_per_unit": 5830.0, "pct_load": 32.4, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": "W1: Xuất cầu thang, lan can"}, {"plant": "HT", "code": "VN 800", "market": "ĐNA", "kh": 28, "actual": 28, "cont": 0, "xe": 28, "trips": 28, "kg": 553696.0, "target_kg": 504000.0, "kg_per_unit": 19774.9, "pct_load": 109.9, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "VN 830", "market": "ĐNA", "kh": 6, "actual": 6, "cont": 0, "xe": 6, "trips": 6, "kg": 166620.0, "target_kg": 108000.0, "kg_per_unit": 27770.0, "pct_load": 154.3, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "VN 835", "market": "ĐNA", "kh": 1, "actual": 1, "cont": 0, "xe": 1, "trips": 1, "kg": 19030.0, "target_kg": 18000.0, "kg_per_unit": 19030.0, "pct_load": 105.7, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "HT", "code": "VN 857", "market": "ĐNA", "kh": 2, "actual": 2, "cont": 0, "xe": 2, "trips": 2, "kg": 35880.0, "target_kg": 36000.0, "kg_per_unit": 17940.0, "pct_load": 99.7, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "remark": ""}, {"plant": "DCF", "code": "AU863", "market": "ÚC", "kh": null, "actual": 23, "cont": 23, "xe": 0, "trips": 23, "kg": 425597.36, "target_kg": 506000.0, "kg_per_unit": 18504.2, "pct_load": 84.1, "pct_kh": null, "neo_xe": null, "tre_cutoff": null, "remark": ""}, {"plant": "DCF", "code": "AU901", "market": "ÚC", "kh": null, "actual": 5, "cont": 5, "xe": 0, "trips": 5, "kg": 68716.42, "target_kg": 110000.0, "kg_per_unit": 13743.3, "pct_load": 62.5, "pct_kh": null, "neo_xe": null, "tre_cutoff": null, "remark": ""}, {"plant": "DCF", "code": "VN754", "market": "NĐ", "kh": null, "actual": 5, "cont": 0, "xe": 5, "trips": 5, "kg": 82685.33, "target_kg": 90000.0, "kg_per_unit": 16537.1, "pct_load": 91.9, "pct_kh": null, "neo_xe": null, "tre_cutoff": null, "remark": ""}, {"plant": "DCF", "code": "VN833", "market": "NĐ", "kh": null, "actual": 13, "cont": 0, "xe": 13, "trips": 13, "kg": 310148.33, "target_kg": 234000.0, "kg_per_unit": 23857.6, "pct_load": 132.5, "pct_kh": null, "neo_xe": null, "tre_cutoff": null, "remark": ""}, {"plant": "DCF", "code": "VN877", "market": "Gia công", "kh": null, "actual": 8, "cont": 0, "xe": 8, "trips": 8, "kg": 100096.3, "target_kg": 144000.0, "kg_per_unit": 12512.0, "pct_load": 69.5, "pct_kh": null, "neo_xe": null, "tre_cutoff": null, "remark": "GIA CÔNG KIRBY"}, {"plant": "DCF", "code": "VN881", "market": "Gia công", "kh": null, "actual": 16, "cont": 0, "xe": 16, "trips": 16, "kg": 231737.42, "target_kg": 288000.0, "kg_per_unit": 14483.6, "pct_load": 80.5, "pct_kh": null, "neo_xe": null, "tre_cutoff": null, "remark": "GIA CÔNG KIRBY - XE; GIA CÔNG KIRBY - XE KB; GIA CÔNG KIRBY - XE SB"}];
+  const PLANTS = [{"plant": "SB Phú Mỹ", "short": "SB", "cont": 69, "xe": 14, "trips": 83, "kg": 1666720.0, "tons": 1666.72, "share": 27.77, "kg_unit": 20081, "kg_cont": 20499, "kg_xe": 18019, "target_kg": 1770000, "pct_load": 94.2, "file_pct_load": 102.5, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "color": "#2563eb", "soft": "#eff6ff", "source": "BÁO CÁO SHIPPING THÁNG 11 NHÀ MÁY SB PHÚ MỸ.xlsx (Sheet: BC_THANG_NM)", "notes": ["File gốc chia mẫu số 20.000 kg (hiển thị 102,5%) và chỉ tính BQ trên 69 Cont ÚC (20.499 kg/cont). Chuẩn hóa theo định mức 22T/Cont & 18T/Xe đạt 94,2% (Xanh), BQ chung 83 chuyến là 20.081 kg/đv.", "Cột I tiêu đề ghi 'Tấn' nhưng giá trị thực nhập bằng kg (1.666.720 kg = 1.666,72 tấn).", "Các dòng trống R20:R28 và cột ẩn Z:AB có 168 ô lỗi #REF! do tách sheet rời khỏi template."]}, {"plant": "HT", "short": "HT", "cont": 119, "xe": 38, "trips": 157, "kg": 3116208.0, "tons": 3116.208, "share": 51.92, "kg_unit": 19848, "kg_cont": 19623, "kg_xe": 20554, "target_kg": 3282000, "pct_load": 95.0, "file_pct_load": null, "pct_kh": 100.0, "neo_xe": 0, "tre_cutoff": 0, "color": "#0d9488", "soft": "#f0fdfa", "source": "HTSB_Shipping_Báo cáo T11.2026.xlsx (Tổng hợp 4 sheet tuần BC_TUAN_NM 1–4)", "notes": ["Sheet BC_THANG_BOD có 11 ô lỗi #REF!; DATA_XUAT và THEO DÕI NEO_XE đang chứa dữ liệu mẫu 09/2026 nên không sử dụng.", "File gộp 5 mã nội địa VN (38 xe, 781,06 tấn) vào nhóm JOB ĐNA (chỉ SG 834 — 3 cont, 20,93 tấn — là ĐNA). Tuần 3 gán nhầm SG 834 sang ÚC; Tuần 4 để trống cột Thị trường dòng 15–24.", "4 dòng Cont 20' bị chia mẫu số 10.000 kg (chuẩn 17.000 kg); dòng TỔNG mỗi tuần dùng AVERAGE không gia quyền; bảng tóm tắt JOB ĐNA Tuần 2 & 4 đặt số xe (7 & 11) vào cột SL Cont."]}, {"plant": "DCF", "short": "DCF", "cont": 28, "xe": 42, "trips": 70, "kg": 1218981.16, "tons": 1218.981, "share": 20.31, "kg_unit": 17414, "kg_cont": 17654, "kg_xe": 17254, "target_kg": 1372000, "pct_load": 88.9, "file_pct_load": null, "pct_kh": null, "neo_xe": null, "tre_cutoff": null, "color": "#d97706", "soft": "#fffbeb", "source": "DCF GIAO SB-HTSB THÁNG 11.2026 RV01.xlsx (Sheet: TỔNG HỢP TUẦN & đối chiếu T11)", "notes": ["Chênh số chuyến (74 vs 70): Sheet T11 có 74 dòng phiếu xuất (46 xe + 28 cont), TỔNG HỢP TUẦN ghi 70 chuyến (42 xe + 28 cont) vì VN881 có 4 cặp phiếu ghép trên cùng 1 xe/ngày (51B 32330, 50E 14902 ngày 26/11; 61C 29360 ngày 27/11; 61E 02322 ngày 28/11).", "Chênh khối lượng (+44,13 kg): TỔNG HỢP TUẦN đạt 1.218.981,16 kg so với T11 là 1.218.937,03 kg (gồm 1.201.151,70 kg KCT + 17.785,33 kg Buyout ở VN833) do nhập tay chênh nhẹ ở VN881 (+40,11 kg), VN833 (+4,00 kg), VN754 (+0,02 kg). Không có lỗi #VALUE! trong 2 sheet T11.", "Chưa có dữ liệu cho các chỉ số: % đạt KH, Neo xe, Trễ cut-off."]}];
+  const WEEKLY = {"HT": [{"week": "Tuần 1", "range": "01–07/11", "cont": 38, "xe": 12, "trips": 50, "tons": 906.1, "kg_unit": 18122, "pct": 86.5}, {"week": "Tuần 2", "range": "09–15/11", "cont": 40, "xe": 7, "trips": 47, "tons": 968.052, "kg_unit": 20597, "pct": 96.7}, {"week": "Tuần 3", "range": "16–22/11", "cont": 16, "xe": 8, "trips": 24, "tons": 472.02, "kg_unit": 19668, "pct": 96.1}, {"week": "Tuần 4", "range": "23–29/11", "cont": 25, "xe": 11, "trips": 36, "tons": 770.036, "kg_unit": 21390, "pct": 103.6}], "DCF": [{"week": "Tuần 1", "range": "02–08/11", "cont": 5, "xe": 10, "trips": 15, "tons": 235.839, "kg_unit": 15723, "pct": 81.3}, {"week": "Tuần 2", "range": "09–15/11", "cont": 14, "xe": 2, "trips": 16, "tons": 276.112, "kg_unit": 17257, "pct": 80.3}, {"week": "Tuần 3", "range": "16–22/11", "cont": 7, "xe": 13, "trips": 20, "tons": 351.965, "kg_unit": 17598, "pct": 90.7}, {"week": "Tuần 4", "range": "23–30/11", "cont": 2, "xe": 17, "trips": 19, "tons": 355.064, "kg_unit": 18688, "pct": 101.4}]};
+
+  const state = {
+    tab: "overview",
+    plant: "ALL",
+    market: "ALL",
+    load: "ALL",
+    search: "",
+    sortKey: "pct_load",
+    sortDir: "asc",
+    cmode: "BOTH",
+    smode: "PLANT",
+    wmode: "BOTH",
+    selectedWeekIdx: 3
+  };
+
+  const fmt = (n, d = 0) => (n === null || n === undefined || Number.isNaN(n))
+    ? "Chưa có dữ liệu"
+    : Number(n).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+  const statusOf = (pct) => {
+    if (pct === null || pct === undefined || Number.isNaN(pct)) return { cls: "b-gray", label: "Chưa có dữ liệu" };
+    if (pct >= 90) return { cls: "b-green", label: "Xanh" };
+    if (pct >= 80) return { cls: "b-yellow", label: "Vàng" };
+    return { cls: "b-red", label: "Đỏ" };
+  };
+
+  const pTag = (p) => p === "SB Phú Mỹ" ? "t-sb" : (p === "HT" ? "t-ht" : "t-dcf");
+
+  // Tooltip
+  const tip = document.getElementById("tooltip");
+  function showTip(e, html) {
+    tip.innerHTML = html;
+    tip.style.display = "block";
+    tip.style.left = Math.min(window.innerWidth - 270, e.clientX + 14) + "px";
+    tip.style.top = Math.max(10, e.clientY - 12) + "px";
+  }
+  function hideTip() { tip.style.display = "none"; }
+
+  // Drawer
+  const drawer = document.getElementById("drawer");
+  const backdrop = document.getElementById("drawerBackdrop");
+  function openDrawer(title, sub, bodyHtml) {
+    document.getElementById("drawerTitle").textContent = title;
+    document.getElementById("drawerSub").textContent = sub;
+    document.getElementById("drawerBody").innerHTML = bodyHtml;
+    drawer.classList.add("open");
+    backdrop.classList.add("open");
+    drawer.setAttribute("aria-hidden", "false");
+    const actBtn = document.getElementById("drawerFilterPlantBtn");
+    if (actBtn) {
+      actBtn.addEventListener("click", () => {
+        setPlant(actBtn.dataset.plant);
+        setTab("projects");
+        closeDrawer();
+      });
+    }
+  }
+  function closeDrawer() {
+    drawer.classList.remove("open");
+    backdrop.classList.remove("open");
+    drawer.setAttribute("aria-hidden", "true");
+  }
+  document.getElementById("drawerClose").addEventListener("click", closeDrawer);
+  backdrop.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
+
+  function openPlantDrawer(plantName) {
+    const p = PLANTS.find(x => x.plant === plantName);
+    if (!p) return;
+    const st = statusOf(p.pct_load);
+    const pProjs = PROJECTS.filter(x => x.plant === plantName);
+    const redCount = pProjs.filter(x => x.pct_load < 80).length;
+    const yellowCount = pProjs.filter(x => x.pct_load >= 80 && x.pct_load < 90).length;
+    const body = `
+      <div class="kv-grid">
+        <div class="kv-box"><div class="kv-k">Tổng sản lượng</div><div class="kv-v">${fmt(p.tons, 2)} T</div></div>
+        <div class="kv-box"><div class="kv-k">Tỷ trọng toàn hệ thống</div><div class="kv-v">${fmt(p.share, 2)}%</div></div>
+        <div class="kv-box"><div class="kv-k">SL Cont / SL Xe</div><div class="kv-v">${p.cont} / ${p.xe}</div></div>
+        <div class="kv-box"><div class="kv-k">Tải BQ chung</div><div class="kv-v">${fmt(p.kg_unit)} kg/đv</div></div>
+        <div class="kv-box"><div class="kv-k">BQ Cont / BQ Xe</div><div class="kv-v">${fmt(p.kg_cont)} / ${fmt(p.kg_xe)}</div></div>
+        <div class="kv-box"><div class="kv-k">% Đạt tải chuẩn</div><div class="kv-v"><span class="badge ${st.cls}">${fmt(p.pct_load, 1)}% (${st.label})</span></div></div>
+        <div class="kv-box"><div class="kv-k">% Đạt kế hoạch</div><div class="kv-v">${p.pct_kh !== null ? fmt(p.pct_kh, 1) + "%" : "Chưa có dữ liệu"}</div></div>
+        <div class="kv-box"><div class="kv-k">Neo xe / Cut-off</div><div class="kv-v">${p.neo_xe !== null ? p.neo_xe + " / " + p.tre_cutoff : "Chưa có dữ liệu"}</div></div>
+      </div>
+      <div class="drawer-sec-title">Phân bố cảnh báo dự án (${pProjs.length} dự án)</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+        <span class="badge b-red">Đỏ (&lt;80%): ${redCount}</span>
+        <span class="badge b-yellow">Vàng (80–90%): ${yellowCount}</span>
+        <span class="badge b-green">Xanh (≥90%): ${pProjs.length - redCount - yellowCount}</span>
+      </div>
+
+      <button type="button" class="drawer-action" id="drawerFilterPlantBtn" data-plant="${p.plant}">Xem toàn bộ ${pProjs.length} dự án của ${p.plant} →</button>
+    `;
+    openDrawer(`Nhà máy ${p.plant}`, p.source, body);
+  }
+
+  function openProjectDrawer(proj) {
+    const st = statusOf(proj.pct_load);
+    const diffKg = proj.kg - proj.target_kg;
+    const body = `
+      <div class="kv-grid">
+        <div class="kv-box"><div class="kv-k">Nhà máy</div><div class="kv-v"><span class="p-tag ${pTag(proj.plant)}">${proj.plant}</span></div></div>
+        <div class="kv-box"><div class="kv-k">Thị trường</div><div class="kv-v">${proj.market}</div></div>
+        <div class="kv-box"><div class="kv-k">SL Cont / SL Xe</div><div class="kv-v">${proj.cont} Cont · ${proj.xe} Xe</div></div>
+        <div class="kv-box"><div class="kv-k">Tổng chuyến</div><div class="kv-v">${proj.trips} chuyến</div></div>
+        <div class="kv-box"><div class="kv-k">Sản lượng thực tế</div><div class="kv-v">${fmt(proj.kg / 1000, 3)} T</div></div>
+        <div class="kv-box"><div class="kv-k">Tải mục tiêu chuẩn</div><div class="kv-v">${fmt(proj.target_kg / 1000, 2)} T</div></div>
+        <div class="kv-box"><div class="kv-k">Tải bình quân</div><div class="kv-v">${fmt(proj.kg_per_unit, 0)} kg/đv</div></div>
+        <div class="kv-box"><div class="kv-k">% Đạt tải chuẩn</div><div class="kv-v"><span class="badge ${st.cls}">${fmt(proj.pct_load, 1)}% (${st.label})</span></div></div>
+      </div>
+      <div class="drawer-sec-title">Chênh lệch so với định mức</div>
+      <div class="kv-box" style="margin-bottom:12px">
+        <div class="kv-v" style="color:${diffKg >= 0 ? '#166534' : '#991b1b'}">${diffKg >= 0 ? '+' : ''}${fmt(diffKg, 0)} kg (${diffKg >= 0 ? 'Vượt' : 'Thiếu'} tải chuẩn)</div>
+      </div>
+      <div class="drawer-sec-title">Ghi chú / Nguyên nhân ghi trong file</div>
+      <div class="drawer-note">
+        ${proj.remark ? proj.remark : "File báo cáo gốc không ghi nhận lý do/remark cho dự án này."}
+      </div>
+    `;
+    openDrawer(`Dự án ${proj.code}`, `${proj.plant} · Thị trường ${proj.market}`, body);
+  }
+
+  // Navigation & State Helpers
+  function setTab(tab) {
+    state.tab = tab;
+    document.querySelectorAll("#navTabs .nav-tab").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+    document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + tab));
+  }
+
+  function setPlant(plant) {
+    state.plant = plant;
+    document.querySelectorAll("#plantPills .p-pill").forEach(b => b.classList.toggle("active", b.dataset.plant === plant));
+    renderAll();
+  }
+
+  function getPlantFiltered() {
+    return state.plant === "ALL" ? PROJECTS : PROJECTS.filter(p => p.plant === state.plant);
+  }
+
+  function getProjectTableList() {
+    const q = state.search.trim().toLowerCase();
+    return getPlantFiltered().filter(p => {
+      if (state.market !== "ALL" && p.market !== state.market) return false;
+      if (state.load === "RED" && p.pct_load >= 80) return false;
+      if (state.load === "YELLOW" && (p.pct_load < 80 || p.pct_load >= 90)) return false;
+      if (state.load === "GREEN" && p.pct_load < 90) return false;
+      if (q && !p.code.toLowerCase().includes(q) && !(p.remark || "").toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }
+
+  // Renderers
+  function renderKPIs() {
+    const list = getPlantFiltered();
+    const cont = list.reduce((s, x) => s + x.cont, 0);
+    const xe = list.reduce((s, x) => s + x.xe, 0);
+    const trips = cont + xe;
+    const kg = list.reduce((s, x) => s + x.kg, 0);
+    const tkg = list.reduce((s, x) => s + x.target_kg, 0);
+    const avg = trips ? kg / trips : 0;
+    const pct = tkg ? (kg / tkg) * 100 : null;
+    const st = statusOf(pct);
+    const redCnt = list.filter(x => x.pct_load < 80).length;
+
+    const neoText = state.plant === "DCF"
+      ? "Chưa có dữ liệu"
+      : (state.plant === "ALL" ? "0 / 0 (SB & HT)" : "0 neo · 0 trễ");
+
+    document.getElementById("kpiStrip").innerHTML = `
+      <div class="kpi-card">
+        <div class="kpi-top"><span class="kpi-lbl">Tổng sản lượng</span><span class="badge b-gray">${trips} chuyến</span></div>
+        <div class="kpi-num">${fmt(kg / 1000, 2)} T</div>
+        <div class="kpi-meta">${cont} Cont · ${xe} Xe (${fmt(kg, 0)} kg)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-top"><span class="kpi-lbl">Tải bình quân &amp; % Đạt tải</span><span class="badge ${st.cls}">${pct !== null ? fmt(pct, 1) + "%" : "—"}</span></div>
+        <div class="kpi-num">${fmt(avg, 0)} kg</div>
+        <div class="kpi-meta">Mức đánh giá chuẩn: <strong>${st.label}</strong></div>
+      </div>
+      <div class="kpi-card clickable" id="kpiAlertCard">
+        <div class="kpi-top"><span class="kpi-lbl">Cảnh báo tải thấp</span><span class="badge ${redCnt > 0 ? 'b-red' : 'b-green'}">&lt; 80%</span></div>
+        <div class="kpi-num">${redCnt} dự án</div>
+        <div class="kpi-meta"><span class="link-hint">Nhấn để xem danh sách →</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-top"><span class="kpi-lbl">Neo xe / Trễ cut-off</span><span class="badge ${state.plant === 'DCF' ? 'b-gray' : 'b-green'}">${state.plant === 'DCF' ? 'Thiếu data' : 'Ổn định'}</span></div>
+        <div class="kpi-num" style="font-size:${state.plant === 'DCF' ? '18px' : '24px'}">${neoText}</div>
+        <div class="kpi-meta">${state.plant === 'ALL' ? 'DCF chưa ghi nhận Neo xe / Cut-off' : (state.plant === 'DCF' ? 'Không có trong file DCF' : 'Đạt 100% KH đóng hàng')}</div>
+      </div>
+    `;
+
+    document.getElementById("kpiAlertCard").addEventListener("click", () => setTab("audit"));
+  }
+
+  function renderPlantCards() {
+    document.getElementById("plantCards").innerHTML = PLANTS.map(p => {
+      const st = statusOf(p.pct_load);
+      const isFocused = state.plant === p.plant ? "focused" : "";
+      const fillW = Math.min(100, p.pct_load).toFixed(1);
+      return `
+        <div class="plant-card ${isFocused}" data-open-plant="${p.plant}">
+          <div class="pc-head">
+            <div class="pc-name"><span class="pc-dot" style="background:${p.color}"></span>${p.plant}</div>
+            <span class="badge ${st.cls}">${fmt(p.pct_load, 1)}% · ${st.label}</span>
+          </div>
+          <div class="pc-metrics">
+            <div><div class="pc-m-lbl">Sản lượng</div><div class="pc-m-val">${fmt(p.tons, 1)} T</div></div>
+            <div><div class="pc-m-lbl">Chuyến</div><div class="pc-m-val">${p.trips}</div></div>
+            <div><div class="pc-m-lbl">Tải BQ</div><div class="pc-m-val">${fmt(p.kg_unit)}</div></div>
+          </div>
+          <div class="prog-track"><div class="prog-fill" style="width:${fillW}%;background:${p.color}"></div></div>
+          <div class="pc-foot">
+            <span>Tỷ trọng ${fmt(p.share, 1)}% · ${p.cont}C / ${p.xe}X</span>
+            <span class="link-hint">Xem hồ sơ →</span>
+          </div>
+        </div>`;
+    }).join("");
+
+    document.querySelectorAll(".plant-card").forEach(c => {
+      c.addEventListener("click", () => openPlantDrawer(c.dataset.openPlant));
+    });
+  }
+
+  function renderCompChart() {
+    const w = 540, h = 240, padL = 48, padR = 52, padT = 20, padB = 34;
+    const plotW = w - padL - padR, plotH = h - padT - padB;
+    const yT = (v) => padT + plotH * (1 - v / 3500);
+    const yK = (v) => padT + plotH * (1 - v / 25000);
+    const showBars = state.cmode !== "KG";
+    const showLine = state.cmode !== "TONS";
+
+    let grid = "";
+    [0, 1000, 2000, 3000].forEach(v => {
+      const y = yT(v);
+      grid += `<line x1="${padL}" y1="${y}" x2="${w - padR}" y2="${y}" stroke="#e5eaf2"/>`;
+      if (showBars) grid += `<text x="${padL - 7}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="#64748b">${v}T</text>`;
+    });
+    if (showLine) {
+      [10000, 18000, 22000].forEach(v => {
+        const y = yK(v);
+        grid += `<text x="${w - padR + 7}" y="${y + 4}" font-size="10.5" fill="#64748b">${v/1000}k</text>`;
+      });
+      grid += `<line x1="${padL}" y1="${yK(22000)}" x2="${w - padR}" y2="${yK(22000)}" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="5,4"/>`;
+      grid += `<line x1="${padL}" y1="${yK(18000)}" x2="${w - padR}" y2="${yK(18000)}" stroke="#d97706" stroke-width="1.4" stroke-dasharray="4,4"/>`;
+    }
+
+    const slot = plotW / PLANTS.length;
+    let bars = "", pts = [], dots = "";
+    PLANTS.forEach((p, i) => {
+      const cx = padL + slot * (i + 0.5);
+      const op = (state.plant === "ALL" || state.plant === p.plant) ? "1" : "0.35";
+      if (showBars) {
+        const by = yT(p.tons), bh = padT + plotH - by;
+        bars += `<g opacity="${op}" style="cursor:pointer" class="svg-tip plant-hit" data-plant="${p.plant}"
+          data-tip="<strong>${p.plant}</strong><br>Sản lượng: ${fmt(p.tons,2)} T (${fmt(p.share,1)}%)<br>Tải BQ: ${fmt(p.kg_unit)} kg/đv (${fmt(p.pct_load,1)}%)">
+          <rect x="${cx - 28}" y="${by}" width="56" height="${bh}" rx="7" fill="${p.color}"/>
+          <text x="${cx}" y="${by - 6}" text-anchor="middle" font-size="11.5" font-weight="700" fill="${p.color}">${fmt(p.tons,1)}T</text>
+        </g>`;
+      }
+      if (showLine) {
+        const ky = yK(p.kg_unit);
+        pts.push(`${cx},${ky}`);
+        dots += `<g style="cursor:pointer" class="svg-tip plant-hit" data-plant="${p.plant}"
+          data-tip="<strong>${p.plant} — Tải BQ</strong><br>${fmt(p.kg_unit)} kg/đv (${fmt(p.pct_load,1)}% mục tiêu)">
+          <circle cx="${cx}" cy="${ky}" r="6" fill="#0f172a" stroke="#fff" stroke-width="2"/>
+          <rect x="${cx - 28}" y="${ky - 24}" width="56" height="17" rx="4" fill="#0f172a"/>
+          <text x="${cx}" y="${ky - 12}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">${fmt(p.kg_unit)}</text>
+        </g>`;
+      }
+      bars += `<text x="${cx}" y="${h - 10}" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">${p.plant}</text>`;
+    });
+
+    document.getElementById("compChart").innerHTML = `
+      <svg viewBox="0 0 ${w} ${h}">
+        ${grid}${bars}
+        ${showLine ? `<polyline fill="none" stroke="#0f172a" stroke-width="2" points="${pts.join(" ")}"/>` : ""}
+        ${dots}
+      </svg>`;
+
+    document.querySelectorAll("#compChart .plant-hit").forEach(el => {
+      el.addEventListener("click", () => openPlantDrawer(el.dataset.plant));
+    });
+  }
+
+  function renderShareChart() {
+    const box = document.getElementById("shareChart");
+    if (state.smode === "PLANT") {
+      const r = 68, cx = 86, cy = 86, circ = 2 * Math.PI * r;
+      let off = 0;
+      const segs = PLANTS.map(p => {
+        const len = (p.share / 100) * circ;
+        const op = (state.plant === "ALL" || state.plant === p.plant) ? "1" : "0.35";
+        const s = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${p.color}" stroke-width="22"
+          stroke-dasharray="${len} ${circ - len}" stroke-dashoffset="${-off}" opacity="${op}" style="cursor:pointer"
+          class="svg-tip share-plant-hit" data-plant="${p.plant}"
+          data-tip="<strong>${p.plant}</strong><br>${fmt(p.tons,2)} T (${fmt(p.share,2)}%) · ${p.trips} chuyến"/>`;
+        off += len;
+        return s;
+      }).join("");
+
+      const list = PLANTS.map(p => `
+        <div class="share-item share-plant-hit" data-plant="${p.plant}">
+          <div class="share-top">
+            <span style="font-weight:700;display:flex;align-items:center;gap:7px"><span class="pc-dot" style="background:${p.color}"></span>${p.plant}</span>
+            <span style="font-weight:800;color:${p.color}">${fmt(p.share,1)}%</span>
+          </div>
+          <div style="font-size:12px;color:#64748b">${fmt(p.tons,2)} tấn · ${p.trips} chuyến</div>
+        </div>`).join("");
+
+      box.innerHTML = `<div class="donut-flex">
+        <svg width="172" height="172" viewBox="0 0 172 172" style="flex:0 0 172px">
+          <g transform="rotate(-90 86 86)">${segs}</g>
+          <text x="86" y="82" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">6.001,9 T</text>
+          <text x="86" y="99" text-anchor="middle" font-size="11" fill="#64748b">310 chuyến</text>
+        </svg>
+        <div class="share-list">${list}</div>
+      </div>`;
+
+      box.querySelectorAll(".share-plant-hit").forEach(el => {
+        el.addEventListener("click", () => { setPlant(el.dataset.plant); });
+      });
+    } else {
+      const base = getPlantFiltered();
+      const totKg = base.reduce((s, x) => s + x.kg, 0);
+      const mkts = [
+        { k: "ÚC", label: "ÚC (Australia)", color: "#2563eb" },
+        { k: "ĐNA", label: "ĐNA (nhóm JOB ĐNA của HT)", color: "#0d9488" },
+        { k: "NĐ", label: "NĐ (Nội địa SB & DCF)", color: "#6366f1" },
+        { k: "Gia công", label: "Gia công (Kirby — DCF)", color: "#d97706" }
+      ];
+      box.innerHTML = `<div class="share-list">` + mkts.map(m => {
+        const rows = base.filter(x => x.market === m.k);
+        const kg = rows.reduce((s, x) => s + x.kg, 0);
+        const tkg = rows.reduce((s, x) => s + x.target_kg, 0);
+        const trips = rows.reduce((s, x) => s + x.trips, 0);
+        const sh = totKg ? (kg / totKg) * 100 : 0;
+        const pct = tkg ? (kg / tkg) * 100 : null;
+        const st = statusOf(pct);
+        return `
+          <div class="share-item share-mkt-hit" data-mkt="${m.k}">
+            <div class="share-top">
+              <span><strong>${m.label}</strong> <span style="color:#64748b">(${trips} chuyến)</span></span>
+              <span><strong>${fmt(kg/1000,1)} T</strong> (${fmt(sh,1)}%) ${pct !== null ? `<span class="badge ${st.cls}">${fmt(pct,1)}%</span>` : ""}</span>
+            </div>
+            <div class="prog-track"><div class="prog-fill" style="width:${sh.toFixed(1)}%;background:${m.color}"></div></div>
+          </div>`;
+      }).join("") + `</div>`;
+
+      box.querySelectorAll(".share-mkt-hit").forEach(el => {
+        el.addEventListener("click", () => {
+          state.market = el.dataset.mkt;
+          document.getElementById("marketSelect").value = el.dataset.mkt;
+          setTab("projects");
+          renderProjects();
+        });
+      });
+    }
+  }
+
+  function renderSummaryTable() {
+    const rows = PLANTS.map(p => {
+      const st = statusOf(p.pct_load);
+      const kh = p.pct_kh !== null ? `<span class="badge b-green">${fmt(p.pct_kh,1)}%</span>` : `<span class="badge b-gray">Chưa có</span>`;
+      const inc = p.neo_xe !== null ? `<span class="badge b-green">0 / 0</span>` : `<span class="badge b-gray">Chưa có</span>`;
+      return `
+        <tr class="clickable" data-plant="${p.plant}">
+          <td><span class="p-tag ${pTag(p.plant)}">${p.plant}</span></td>
+          <td class="num">${p.cont}</td>
+          <td class="num">${p.xe}</td>
+          <td class="num"><strong>${p.trips}</strong></td>
+          <td class="num"><strong>${fmt(p.tons,3)}</strong></td>
+          <td class="num">${fmt(p.share,2)}%</td>
+          <td class="num">${fmt(p.kg_unit)}</td>
+          <td class="ctr"><span class="badge ${st.cls}">${fmt(p.pct_load,1)}%</span></td>
+          <td class="ctr">${kh}</td>
+          <td class="ctr">${inc}</td>
+          <td class="ctr"><span class="badge ${st.cls}">${st.label}</span></td>
+        </tr>`;
+    }).join("");
+
+    const total = `
+      <tr class="row-total">
+        <td>TỔNG 3 NHÀ MÁY</td>
+        <td class="num">216</td>
+        <td class="num">94</td>
+        <td class="num">310</td>
+        <td class="num">6.001,909</td>
+        <td class="num">100,00%</td>
+        <td class="num">19.361</td>
+        <td class="ctr"><span class="badge b-green">93,4%</span></td>
+        <td class="ctr"><span class="badge b-green">100,0%*</span></td>
+        <td class="ctr"><span class="badge b-green">0 / 0*</span></td>
+        <td class="ctr"><span class="badge b-green">Xanh</span></td>
+      </tr>`;
+
+    const tb = document.getElementById("summaryTbody");
+    tb.innerHTML = rows + total;
+    tb.querySelectorAll("tr.clickable").forEach(r => {
+      r.addEventListener("click", () => openPlantDrawer(r.dataset.plant));
+    });
+  }
+
+  function renderWeeklyChart() {
+    const w = 780, h = 230, padL = 50, padR = 52, padT = 22, padB = 36;
+    const plotW = w - padL - padR, plotH = h - padT - padB;
+    const yT = (v) => padT + plotH * (1 - v / 1100);
+    const yK = (v) => padT + plotH * (1 - v / 24000);
+    const showHT = state.wmode !== "DCF";
+    const showDCF = state.wmode !== "HT";
+
+    let grid = "";
+    [0, 250, 500, 750, 1000].forEach(v => {
+      const y = yT(v);
+      grid += `<line x1="${padL}" y1="${y}" x2="${w - padR}" y2="${y}" stroke="#e5eaf2"/>`;
+      grid += `<text x="${padL - 7}" y="${y + 4}" text-anchor="end" font-size="11" fill="#64748b">${v}T</text>`;
+    });
+    [12000, 18000, 22000].forEach(v => {
+      const y = yK(v);
+      grid += `<text x="${w - padR + 7}" y="${y + 4}" font-size="11" fill="#64748b">${v/1000}k</text>`;
+    });
+
+    const slot = plotW / 4;
+    let bars = "", htPts = [], dcfPts = [], dots = "";
+    for (let i = 0; i < 4; i++) {
+      const cx = padL + slot * (i + 0.5);
+      const hw = WEEKLY.HT[i], dw = WEEKLY.DCF[i];
+      const isSel = state.selectedWeekIdx === i;
+      if (isSel) {
+        bars += `<rect x="${cx - 56}" y="${padT - 4}" width="112" height="${plotH + 8}" rx="10" fill="#eff6ff"/>`;
+      }
+      if (showHT) {
+        const bx = showDCF ? cx - 32 : cx - 22, bw = showDCF ? 28 : 44;
+        const by = yT(hw.tons), bh = padT + plotH - by;
+        bars += `<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="5" fill="#0d9488" opacity="0.88" style="cursor:pointer"
+          class="svg-tip wk-hit" data-wi="${i}" data-tip="<strong>HT — ${hw.week} (${hw.range})</strong><br>${fmt(hw.tons,2)} T · ${hw.trips} chuyến<br>Tải BQ: ${fmt(hw.kg_unit)} kg/đv (${fmt(hw.pct,1)}%)"/>`;
+        const ky = yK(hw.kg_unit);
+        htPts.push(`${cx},${ky}`);
+        dots += `<circle cx="${cx}" cy="${ky}" r="5" fill="#0f766e" stroke="#fff" stroke-width="2" style="cursor:pointer" class="wk-hit" data-wi="${i}"/>`;
+      }
+      if (showDCF) {
+        const bx = showHT ? cx + 4 : cx - 22, bw = showHT ? 28 : 44;
+        const by = yT(dw.tons), bh = padT + plotH - by;
+        bars += `<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="5" fill="#d97706" opacity="0.88" style="cursor:pointer"
+          class="svg-tip wk-hit" data-wi="${i}" data-tip="<strong>DCF — ${dw.week} (${dw.range})</strong><br>${fmt(dw.tons,2)} T · ${dw.trips} chuyến<br>Tải BQ: ${fmt(dw.kg_unit)} kg/đv (${fmt(dw.pct,1)}%)"/>`;
+        const ky = yK(dw.kg_unit);
+        dcfPts.push(`${cx},${ky}`);
+        dots += `<circle cx="${cx}" cy="${ky}" r="5" fill="#b45309" stroke="#fff" stroke-width="2" style="cursor:pointer" class="wk-hit" data-wi="${i}"/>`;
+      }
+      bars += `<text x="${cx}" y="${h - 10}" text-anchor="middle" font-size="12" font-weight="${isSel ? '800' : '600'}" fill="${isSel ? '#1d4ed8' : '#334155'}" style="cursor:pointer" class="wk-hit" data-wi="${i}">Tuần ${i+1}</text>`;
+    }
+
+    document.getElementById("weeklyChart").innerHTML = `
+      <svg viewBox="0 0 ${w} ${h}">
+        ${grid}${bars}
+        ${showHT ? `<polyline fill="none" stroke="#0f766e" stroke-width="2.2" points="${htPts.join(" ")}"/>` : ""}
+        ${showDCF ? `<polyline fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="5,3" points="${dcfPts.join(" ")}"/>` : ""}
+        ${dots}
+      </svg>`;
+
+    const idx = state.selectedWeekIdx;
+    const hw = WEEKLY.HT[idx], dw = WEEKLY.DCF[idx];
+    document.getElementById("weekDetailBar").innerHTML = `
+      <span><strong>Đang chọn Tuần ${idx + 1}:</strong></span>
+      <span><span class="p-tag t-ht">HT (${hw.range})</span> ${fmt(hw.tons,2)} T · ${hw.trips} chuyến (${hw.cont}C/${hw.xe}X) · ${fmt(hw.kg_unit)} kg/đv (<strong>${fmt(hw.pct,1)}%</strong>)</span>
+      <span><span class="p-tag t-dcf">DCF (${dw.range})</span> ${fmt(dw.tons,2)} T · ${dw.trips} chuyến (${dw.cont}C/${dw.xe}X) · ${fmt(dw.kg_unit)} kg/đv (<strong>${fmt(dw.pct,1)}%</strong>)</span>
+    `;
+
+    document.querySelectorAll(".wk-hit").forEach(el => {
+      el.addEventListener("click", () => {
+        state.selectedWeekIdx = Number(el.dataset.wi);
+        renderWeeklyChart();
+        bindTooltips();
+      });
+    });
+  }
+
+  function renderProjects() {
+    const list = getProjectTableList().sort((a, b) => {
+      const va = a[state.sortKey], vb = b[state.sortKey];
+      if (typeof va === "string") return state.sortDir === "asc" ? va.localeCompare(vb, "vi") : vb.localeCompare(va, "vi");
+      return state.sortDir === "asc" ? va - vb : vb - va;
+    });
+
+    document.getElementById("projCount").textContent = list.length;
+    document.getElementById("tabProjCount").textContent = getPlantFiltered().length;
+    const totT = list.reduce((s, x) => s + x.kg, 0) / 1000;
+    const totTr = list.reduce((s, x) => s + x.trips, 0);
+    document.getElementById("projTotalPill").textContent = `${list.length} dự án · ${totTr} chuyến · ${fmt(totT, 2)} tấn`;
+
+    document.querySelectorAll("#projectTable th.sortable").forEach(th => {
+      th.querySelector(".sort-arrow").textContent = th.dataset.sort === state.sortKey ? (state.sortDir === "asc" ? "▲" : "▼") : "";
+    });
+
+    const tb = document.getElementById("projectTbody");
+    if (!list.length) {
+      tb.innerHTML = `<tr><td colspan="8" style="text-align:center;padding:28px;color:#64748b">Không có dự án nào khớp bộ lọc.</td></tr>`;
+      return;
+    }
+    tb.innerHTML = list.map((p, idx) => {
+      const st = statusOf(p.pct_load);
+      const rCls = p.pct_load < 80 ? "row-red" : (p.pct_load < 90 ? "row-yellow" : "");
+      return `
+        <tr class="clickable ${rCls}" data-pidx="${idx}">
+          <td><strong>${p.code}</strong></td>
+          <td><span class="p-tag ${pTag(p.plant)}">${p.plant}</span></td>
+          <td>${p.market}</td>
+          <td class="num">${p.trips}</td>
+          <td class="num">${fmt(p.kg / 1000, 3)}</td>
+          <td class="num">${fmt(p.kg_per_unit, 0)}</td>
+          <td class="ctr"><span class="badge ${st.cls}">${fmt(p.pct_load, 1)}%</span></td>
+          <td class="ctr"><span class="link-hint">Xem →</span></td>
+        </tr>`;
+    }).join("");
+
+    tb.querySelectorAll("tr.clickable").forEach(r => {
+      r.addEventListener("click", () => openProjectDrawer(list[Number(r.dataset.pidx)]));
+    });
+  }
+
+  function renderAudit() {
+    const reds = getPlantFiltered().filter(p => p.pct_load < 80).sort((a, b) => a.pct_load - b.pct_load);
+    document.getElementById("tabAlertCount").textContent = reds.length;
+    const tb = document.getElementById("alertTbody");
+    tb.innerHTML = reds.length ? reds.map((p, idx) => `
+      <tr class="clickable row-red" data-ridx="${idx}">
+        <td><strong>${p.code}</strong></td>
+        <td><span class="p-tag ${pTag(p.plant)}">${p.plant}</span></td>
+        <td>${p.market}</td>
+        <td class="num">${p.trips}</td>
+        <td class="num">${fmt(p.kg_per_unit, 0)}</td>
+        <td class="ctr"><span class="badge b-red">${fmt(p.pct_load, 1)}%</span></td>
+        <td style="color:#475569">${p.remark || "<em>Không ghi lý do trong file</em>"}</td>
+      </tr>`).join("")
+      : `<tr><td colspan="7" style="text-align:center;padding:20px;color:#64748b">Không có dự án tải thấp (&lt;80%) trong phạm vi đang lọc.</td></tr>`;
+
+    tb.querySelectorAll("tr.clickable").forEach(r => {
+      r.addEventListener("click", () => openProjectDrawer(reds[Number(r.dataset.ridx)]));
+    });
+
+
+  }
+
+  function bindTooltips() {
+    document.querySelectorAll(".svg-tip").forEach(el => {
+      el.addEventListener("mousemove", e => showTip(e, el.dataset.tip));
+      el.addEventListener("mouseleave", hideTip);
+    });
+  }
+
+  function renderAll() {
+    renderKPIs();
+    renderPlantCards();
+    renderCompChart();
+    renderShareChart();
+    renderSummaryTable();
+    renderWeeklyChart();
+    renderProjects();
+    renderAudit();
+    bindTooltips();
+  }
+
+  // Bind UI Events
+  document.getElementById("navTabs").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-tab]");
+    if (btn) setTab(btn.dataset.tab);
+  });
+  document.getElementById("plantPills").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-plant]");
+    if (btn) setPlant(btn.dataset.plant);
+  });
+  document.getElementById("compMetricSeg").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-cmode]");
+    if (!btn) return;
+    state.cmode = btn.dataset.cmode;
+    document.querySelectorAll("#compMetricSeg button").forEach(b => b.classList.toggle("active", b === btn));
+    renderCompChart();
+    bindTooltips();
+  });
+  document.getElementById("shareModeSeg").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-smode]");
+    if (!btn) return;
+    state.smode = btn.dataset.smode;
+    document.querySelectorAll("#shareModeSeg button").forEach(b => b.classList.toggle("active", b === btn));
+    renderShareChart();
+    bindTooltips();
+  });
+  document.getElementById("weeklyModeSeg").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-wmode]");
+    if (!btn) return;
+    state.wmode = btn.dataset.wmode;
+    document.querySelectorAll("#weeklyModeSeg button").forEach(b => b.classList.toggle("active", b === btn));
+    renderWeeklyChart();
+    bindTooltips();
+  });
+  document.getElementById("searchInput").addEventListener("input", e => {
+    state.search = e.target.value;
+    renderProjects();
+  });
+  document.getElementById("marketSelect").addEventListener("change", e => {
+    state.market = e.target.value;
+    renderProjects();
+  });
+  document.getElementById("loadChips").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-load]");
+    if (!btn) return;
+    state.load = btn.dataset.load;
+    document.querySelectorAll("#loadChips .chip").forEach(b => b.classList.toggle("active", b === btn));
+    renderProjects();
+  });
+  document.querySelectorAll("#projectTable th.sortable").forEach(th => {
+    th.addEventListener("click", () => {
+      const k = th.dataset.sort;
+      if (state.sortKey === k) state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
+      else { state.sortKey = k; state.sortDir = (k === "code" || k === "plant" || k === "market") ? "asc" : "desc"; }
+      renderProjects();
+    });
+  });
+  document.getElementById("jumpRedBtn").addEventListener("click", () => {
+    state.load = "RED";
+    document.querySelectorAll("#loadChips .chip").forEach(b => b.classList.toggle("active", b.dataset.load === "RED"));
+    setTab("projects");
+    renderProjects();
+  });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
