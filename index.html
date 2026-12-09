@@ -277,6 +277,24 @@
     cursor: pointer;
   }
   .seg button.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); }
+  .comp-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .comp-mkt-select {
+    border: 1px solid var(--border);
+    background: var(--surface-alt);
+    color: var(--text);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+  }
+  .comp-mkt-select:focus { border-color: var(--primary); }
 
   /* Badges */
   .badge {
@@ -546,10 +564,19 @@
               <div class="card-title">Sản lượng &amp; Tải bình quân 3 nhà máy</div>
               <div class="card-sub">Di chuột để xem chi tiết · Nhấn vào cột để mở hồ sơ nhà máy</div>
             </div>
-            <div class="seg" id="compMetricSeg">
-              <button type="button" class="active" data-cmode="BOTH">Cả hai</button>
-              <button type="button" data-cmode="TONS">Tấn</button>
-              <button type="button" data-cmode="KG">Kg/đv</button>
+            <div class="comp-controls">
+              <select id="compMarketFilter" class="comp-mkt-select" aria-label="Lọc biểu đồ theo thị trường">
+                <option value="ALL">Tất cả thị trường</option>
+                <option value="ÚC">ÚC</option>
+                <option value="ĐNA">ĐNA (JOB ĐNA - HT)</option>
+                <option value="NĐ">NĐ (Nội địa)</option>
+                <option value="Gia công">Gia công (Kirby)</option>
+              </select>
+              <div class="seg" id="compMetricSeg">
+                <button type="button" class="active" data-cmode="BOTH">Cả hai</button>
+                <button type="button" data-cmode="TONS">Tấn</button>
+                <button type="button" data-cmode="KG">Kg/đv</button>
+              </div>
             </div>
           </div>
           <div class="svg-wrap" id="compChart"></div>
@@ -745,6 +772,7 @@
     sortKey: "pct_load",
     sortDir: "asc",
     cmode: "BOTH",
+    compMarket: "ALL",
     smode: "PLANT",
     wmode: "BOTH",
     selectedWeekIdx: 3
@@ -1048,15 +1076,47 @@
   }
 
   function renderCompChart() {
+    const plants = getPlants();
+    const projs = getProjects();
+    const mkt = state.compMarket;
+
+    const rows = plants.map(p => {
+      if (mkt === "ALL") {
+        return {
+          plant: p.plant, color: p.color,
+          tons: p.tons, trips: p.trips, kg_unit: p.kg_unit,
+          pct_load: p.pct_load, share: p.share
+        };
+      }
+      const sub = projs.filter(x => x.plant === p.plant && x.market === mkt);
+      const kg = sub.reduce((s, x) => s + x.kg, 0);
+      const tkg = sub.reduce((s, x) => s + x.target_kg, 0);
+      const trips = sub.reduce((s, x) => s + x.trips, 0);
+      const totalMktKg = projs.filter(x => x.market === mkt).reduce((s, x) => s + x.kg, 0);
+      return {
+        plant: p.plant, color: p.color,
+        tons: kg / 1000,
+        trips: trips,
+        kg_unit: trips > 0 ? Math.round(kg / trips) : 0,
+        pct_load: tkg > 0 ? (kg / tkg) * 100 : null,
+        share: totalMktKg > 0 ? (kg / totalMktKg) * 100 : 0
+      };
+    });
+
+    const maxBarT = Math.max(100, ...rows.map(r => r.tons));
+    const maxTonsScale = mkt === "ALL" ? 3500 : Math.max(500, Math.ceil((maxBarT * 1.18) / 250) * 250);
+    const maxKgScale = Math.max(25000, ...rows.map(r => Math.ceil((r.kg_unit * 1.12) / 1000) * 1000));
+
     const w = 540, h = 240, padL = 48, padR = 52, padT = 20, padB = 34;
     const plotW = w - padL - padR, plotH = h - padT - padB;
-    const yT = (v) => padT + plotH * (1 - v / 3500);
-    const yK = (v) => padT + plotH * (1 - v / 25000);
+    const yT = (v) => padT + plotH * (1 - v / maxTonsScale);
+    const yK = (v) => padT + plotH * (1 - v / maxKgScale);
     const showBars = state.cmode !== "KG";
     const showLine = state.cmode !== "TONS";
 
     let grid = "";
-    [0, 1000, 2000, 3000].forEach(v => {
+    const tTicks = mkt === "ALL" ? [0, 1000, 2000, 3000] : [0, Math.round(maxTonsScale * 0.33), Math.round(maxTonsScale * 0.66), maxTonsScale];
+    tTicks.forEach(v => {
       const y = yT(v);
       grid += `<line x1="${padL}" y1="${y}" x2="${w - padR}" y2="${y}" stroke="#e5eaf2"/>`;
       if (showBars) grid += `<text x="${padL - 7}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="#64748b">${v}T</text>`;
@@ -1070,25 +1130,33 @@
       grid += `<line x1="${padL}" y1="${yK(18000)}" x2="${w - padR}" y2="${yK(18000)}" stroke="#d97706" stroke-width="1.4" stroke-dasharray="4,4"/>`;
     }
 
-    const plants = getPlants();
-    const slot = plotW / plants.length;
+    const slot = plotW / rows.length;
     let bars = "", pts = [], dots = "";
-    plants.forEach((p, i) => {
+    rows.forEach((p, i) => {
       const cx = padL + slot * (i + 0.5);
       const op = (state.plant === "ALL" || state.plant === p.plant) ? "1" : "0.35";
+      const tipText = p.trips > 0
+        ? `<strong>${p.plant}${mkt !== "ALL" ? " (" + mkt + ")" : ""}</strong><br>Sản lượng: ${fmt(p.tons,2)} T (${fmt(p.share,1)}%)<br>Tải BQ: ${fmt(p.kg_unit)} kg/đv (${fmt(p.pct_load,1)}%)`
+        : `<strong>${p.plant}</strong><br>Không có sản lượng thị trường ${mkt}`;
+
       if (showBars) {
-        const by = yT(p.tons), bh = padT + plotH - by;
-        bars += `<g opacity="${op}" style="cursor:pointer" class="svg-tip plant-hit" data-plant="${p.plant}"
-          data-tip="<strong>${p.plant}</strong><br>Sản lượng: ${fmt(p.tons,2)} T (${fmt(p.share,1)}%)<br>Tải BQ: ${fmt(p.kg_unit)} kg/đv (${fmt(p.pct_load,1)}%)">
-          <rect x="${cx - 28}" y="${by}" width="56" height="${bh}" rx="7" fill="${p.color}"/>
-          <text x="${cx}" y="${by - 6}" text-anchor="middle" font-size="11.5" font-weight="700" fill="${p.color}">${fmt(p.tons,1)}T</text>
-        </g>`;
+        const by = yT(p.tons), bh = Math.max(0, padT + plotH - by);
+        if (p.trips > 0) {
+          bars += `<g opacity="${op}" style="cursor:pointer" class="svg-tip plant-hit" data-plant="${p.plant}" data-tip="${tipText}">
+            <rect x="${cx - 28}" y="${by}" width="56" height="${bh}" rx="7" fill="${p.color}"/>
+            <text x="${cx}" y="${by - 6}" text-anchor="middle" font-size="11.5" font-weight="700" fill="${p.color}">${fmt(p.tons,1)}T</text>
+          </g>`;
+        } else {
+          bars += `<g opacity="0.45" class="svg-tip" data-tip="${tipText}">
+            <text x="${cx}" y="${padT + plotH - 8}" text-anchor="middle" font-size="11" font-weight="600" fill="#94a3b8">0 T</text>
+          </g>`;
+        }
       }
-      if (showLine) {
+      if (showLine && p.trips > 0) {
         const ky = yK(p.kg_unit);
         pts.push(`${cx},${ky}`);
         dots += `<g style="cursor:pointer" class="svg-tip plant-hit" data-plant="${p.plant}"
-          data-tip="<strong>${p.plant} — Tải BQ</strong><br>${fmt(p.kg_unit)} kg/đv (${fmt(p.pct_load,1)}% mục tiêu)">
+          data-tip="<strong>${p.plant} — Tải BQ${mkt !== "ALL" ? " (" + mkt + ")" : ""}</strong><br>${fmt(p.kg_unit)} kg/đv (${fmt(p.pct_load,1)}% mục tiêu)">
           <circle cx="${cx}" cy="${ky}" r="6" fill="#0f172a" stroke="#fff" stroke-width="2"/>
           <rect x="${cx - 28}" y="${ky - 24}" width="56" height="17" rx="4" fill="#0f172a"/>
           <text x="${cx}" y="${ky - 12}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">${fmt(p.kg_unit)}</text>
@@ -1100,7 +1168,7 @@
     document.getElementById("compChart").innerHTML = `
       <svg viewBox="0 0 ${w} ${h}">
         ${grid}${bars}
-        ${showLine ? `<polyline fill="none" stroke="#0f172a" stroke-width="2" points="${pts.join(" ")}"/>` : ""}
+        ${showLine && pts.length > 1 ? `<polyline fill="none" stroke="#0f172a" stroke-width="2" points="${pts.join(" ")}"/>` : ""}
         ${dots}
       </svg>`;
 
@@ -1423,6 +1491,11 @@
     if (!btn) return;
     state.cmode = btn.dataset.cmode;
     document.querySelectorAll("#compMetricSeg button").forEach(b => b.classList.toggle("active", b === btn));
+    renderCompChart();
+    bindTooltips();
+  });
+  document.getElementById("compMarketFilter").addEventListener("change", e => {
+    state.compMarket = e.target.value;
     renderCompChart();
     bindTooltips();
   });
